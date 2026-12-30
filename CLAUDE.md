@@ -14,7 +14,7 @@ npm run check:watch  # Watch mode type checking
 
 ## Tech Stack
 
-- **SvelteKit 2** with **Svelte 5** (uses runes: `$props()`, `$state()`, `@render`)
+- **SvelteKit 3** with **Svelte 5** (uses runes: `$props()`, `$state()`, `@render`)
 - **TypeScript** (strict mode)
 - **Carbon Components Svelte** (IBM design system) for UI components and icons
 - **Vite** build tool; `@sveltejs/adapter-auto` for deployment

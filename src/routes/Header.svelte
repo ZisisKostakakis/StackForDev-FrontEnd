@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { page } from '$app/stores';
-	import ThemeToggle from '$lib/components/ThemeToggle.svelte';
+	import { page } from '$app/state';
+	import ThemeToggle from '#lib/components/ThemeToggle.svelte';
 </script>
 
 <header>
@@ -8,9 +8,9 @@
 		<a href="/" class="logo">StackForDev</a>
 
 		<div class="nav-links">
-			<a href="/" aria-current={$page.url.pathname === '/' ? 'page' : undefined}>Home</a>
-			<a href="/about" aria-current={$page.url.pathname === '/about' ? 'page' : undefined}>About</a>
-			<a href="/customise" aria-current={$page.url.pathname === '/customise' ? 'page' : undefined}>Customise</a>
+			<a href="/" aria-current={page.url.pathname === '/' ? 'page' : undefined}>Home</a>
+			<a href="/about" aria-current={page.url.pathname === '/about' ? 'page' : undefined}>About</a>
+			<a href="/customise" aria-current={page.url.pathname === '/customise' ? 'page' : undefined}>Customise</a>
 		</div>
 
 		<div class="nav-actions">

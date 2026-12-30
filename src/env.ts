@@ -1,0 +1,6 @@
+import { defineEnvVars } from '@sveltejs/kit/env';
+
+export const variables = defineEnvVars({
+	API_URL: { static: true },
+	API_KEY: { static: true }
+});
