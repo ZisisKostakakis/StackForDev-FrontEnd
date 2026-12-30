@@ -1,4 +1,4 @@
-import { API_URL, API_KEY } from "$env/static/private";
+import { API_URL, API_KEY } from "$app/env/private";
 import { fail } from "@sveltejs/kit";
 import type { Actions } from "./$types";
 

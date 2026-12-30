@@ -2,7 +2,7 @@
 	import { enhance } from '$app/forms';
 	import { slide } from 'svelte/transition';
 	import type { ActionData } from './$types';
-	import CodeBlock from '$lib/components/CodeBlock.svelte';
+	import CodeBlock from '#lib/components/CodeBlock.svelte';
 
 	let { form }: { form: ActionData } = $props();
 
